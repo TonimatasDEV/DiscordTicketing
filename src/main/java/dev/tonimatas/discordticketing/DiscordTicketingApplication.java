@@ -9,5 +9,4 @@ public class DiscordTicketingApplication {
     public static void main(String[] args) {
         SpringApplication.run(DiscordTicketingApplication.class, args);
     }
-
 }
